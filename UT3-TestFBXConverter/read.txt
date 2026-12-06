@@ -1,0 +1,16 @@
+
+
+a box 
+random dimension
+with 2 uvs
+2 material ids
+
+used to test the FBX Converter/ Importer
+
+uv01.uvw - box uvs 1
+uv02.uvw - box uvs 1
+box.ASE = a normal ase export (3dsmax 2015).
+box.FBX = the fbx export (3dsmax 2015).
+box.max = the 3dsmax file.
+ut3_fbx_476EFA95.ase = 	The result of our FBX Converter
+	= which gets dumped either by the model or in the %temp% folder.
