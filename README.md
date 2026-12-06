@@ -37,29 +37,29 @@ https://github.com/Arecsu/shatter
 
 
 ---- Online: ----
-1st you should ** Patch your exe directly. I fucking warned you in 2024 DO NOT USE CHC's .dll method.
-OR patch it in memory on-the-fly using the UT3 Tools app, thus not requiring a dll, nor any edits to the exe.
-2nd understand that is not a server patch, because apparently CHC couldn't be bothered.
-so if you don;t how to path you r gaem exe, then your fucked ont he server too, good job!
+* 1st you should ** Patch your exe directly. 
+* I fucking warned you in 2024 DO NOT USE CHC's .dll method.
+* ...OR ...
+* patch it in memory on-the-fly using the UT3 Tools app, thus not requiring a dll, nor any edits to the exe.
+* 2nd understand that is not a server patch, because apparently CHC couldn't be bothered.
 
-// .. so first you lose your server 
-// ... Now you lost PhysX 
+// .. so first you lose your server and noone can be bothered to tell you how to fix it.
+// ... Now you lost PhysX so your usign ai to do stuff for you that breaks other stuff.
 // ... && Now you have a conflict with physx which means you cannto play online, as a result of AI nonsense and ignorance in genral, congratulations.
 * Luckily, you can steal the info and fixes you need from here, for your websites and servers to profit from whilst completely ignoring the fact that i am the one yet again doing this
 
+* You can see this new UT3 tools including "open spy patcher" app by TKBS here:
+* https://www.youtube.com/watch?v=tSCYLLEid8A
+* and here
+* https://www.youtube.com/watch?v=e_WYucfI0gY
 
-You can see this new UT3 tools including "open spy patcher" app by TKBS here:
-https://www.youtube.com/watch?v=tSCYLLEid8A
-and here
-https://www.youtube.com/watch?v=e_WYucfI0gY
-
-You can do it yourself like this:
+* You can do it yourself like this:
 * You only need to know 3 important things
 1. IF you already PATCHED  exe when EPIC took the servers, You need to UNDO that change/ overwrite it again
 2. The so called garbled protocol thingy has never occured for me EVER, if this is happening, you probably fucked something else up
 3. These are just string edits which shoudl be publcily available, nto locked behind soem stupid thing
 
-
+** do this **
 1. Offset: 0192AE70 (17 bytes) -> gpsp.openspy.net
 2. Offset: 0192A738 (17 bytes) -> gpcm.openspy.net
 3. Offset: 01927DB8 (25 bytes) -> %s.available.openspy.net
@@ -75,20 +75,16 @@ You can do it yourself like this:
 13. Offset: 01927380 (64 bytes) -> http://%s.auth.pubsvs.openspy.net/AuthService/AuthService.asmx
 14. Offset: 01747550 (257 bytes) -> afb5818995b3708d0656a5bdd20760aee76537907625f6d23f40bf17029e56808d36966c0804e1d797e310fedd8c06e6c4121d963863d765811fc9baeb2315c9a6eaeb125fad694d9ea4d4a928f223d9f4514533f18a5432dd0435c5c6ac8e276cf29489cb5ac880f16b0d7832ee927d4e27d622d6a450cd1560d7fa882c6c13
 
-
-it  is exactlt he same thign we did with epic
-
-Open UT3.exe in Hex Editor of choice and replace:
-
-	Query Error: ...xáÒ.%s.ms%d.gamespy.com.
-
-with 
-	Query Error: ...xáÒ.u3.epicgames.com....
+** same thing we did with epic servers
+** Open UT3.exe in Hex Editor of choice and replace:
+*	Query Error: ...xáÒ.%s.ms%d.gamespy.com.
+* with 
+*	Query Error: ...xáÒ.u3.epicgames.com....
 
 [gpcm fix]
-change 
-	"u3.epicgames.com"
-to 
-	"gpcm.openspy.net"
+* change 
+*	"u3.epicgames.com"
+* to 
+*	"gpcm.openspy.net"
 Connection accepted.....Parse Error.....Parse Error.....Parse Error.....Parse Error.....gpcm.openspy.net.
 
