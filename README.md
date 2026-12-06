@@ -12,8 +12,7 @@ In Short:
 * People are using AI to build stuff, which is going to cause issues.
 * I have just seen the first negtaive effects of this hit UT3.
 
-[PhysX] 
-1. Fixing the most recent PhysX blunder by people.
+[PhysX]:: Fixing the most recent PhysX blunder by people.
 * 32bit support dropped from RTX 40 series. 
 //...Now people are using AI to pass thru and make translations layers and it has caused a conflict.
 ** unfortunately YOU CAN'T ALL USE THE SAME FUCKING .DLL people, 
@@ -38,7 +37,7 @@ In Short:
 // ...if should be ok, but i do not have modern hardware to test on
 
 
-[Online]
+[Online]:: Fixing the online patch blunders by people.
 * 1st you should ** Patch your exe directly. 
 * I fucking warned you in 2024 DO NOT USE CHC's .dll method.
 * ...OR ...
