@@ -16,19 +16,20 @@ In Short:
 1. Fixing the most recent PhysX blunder by people.
 * 32bit support dropped from RTX 40 series. 
 //...Now people are using AI to pass thru and make translations layers and it has caused a conflict.
-** unfortunately YOU CAN'T ALL USE THE SAME FUCKING .DLL people, beign a good coder, or payign for AI will nor create good content ever, you need a fucking brain that understadns the fuckgin world you live in and the cosequences of random actions!
+** unfortunately YOU CAN'T ALL USE THE SAME FUCKING .DLL people, 
+* note: being a good coder, or paying for AI will not create good content ever!, you need a fucking brain that understadns the fuckgin world you live in and the cosequences of random actions!
 
 ** IF using modern hardware 
-        && IF you patch your exe directly:: 
-                * you can use the physx DINPUT8 hook on the github project called "pxvk-2.0.0"
+**        && IF you patch your exe directly:: 
+**                * you can use the physx DINPUT8 hook on the github project called "pxvk-2.0.0"
 ** IF your using the Dinput8.dll for online patch, then you can't use the physx patch So you need to use another one 
-                                                        -- (https://github.com/Arecsu/shatter).
+**                                                        -- (https://github.com/Arecsu/shatter).
 
 *** BUT it is better to patch your exe directly, and not use the dll hack.
 
-Shatter is written for mirrors edge:
+* Shatter is written for mirrors edge:
 * But mirrors edge binaries are compatible with UT3 
-https://github.com/Arecsu/shatter
+* https://github.com/Arecsu/shatter
 
 [instructions]
 * Take the PhysXCore.dll from M'Edge, and use that for UT3 
