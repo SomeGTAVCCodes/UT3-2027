@@ -20,12 +20,13 @@ In Short:
 * note: being a good coder, or paying for AI will not create good content ever!, you need a fucking brain that understadns the fuckgin world you live in and the cosequences of random actions!
 
 ** IF using modern hardware 
-**        && IF you patch your exe directly:: 
-**                * you can use the physx DINPUT8 hook on the github project called "pxvk-2.0.0"
-** IF your using the Dinput8.dll for online patch, then you can't use the physx patch So you need to use another one 
-**                                                        -- (https://github.com/Arecsu/shatter).
+** && IF you patch your exe directly:: 
+**  you can use the physx Dinput8 hook on the github project called "pxvk-2.0.0" || (https://github.com/Peter0x44/pxvk)
+** IF your using the CHC Dinput8.dll for online patch, then you cannot use the physx patch! 
+** So you need to use another one: (https://github.com/Arecsu/shatter).
 
-*** BUT it is better to patch your exe directly, and not use the dll hack.
+** **__BUT it is better to patch your exe directly, and not use the dll hack.__**
+* See below or use the included patched exe in UT3Tools.
 
 * Shatter is written for mirrors edge:
 * But mirrors edge binaries are compatible with UT3 
@@ -37,13 +38,14 @@ In Short:
 // ...if should be ok, but i do not have modern hardware to test on
 
 
----- Online: ----
+[Online]
 * 1st you should ** Patch your exe directly. 
 * I fucking warned you in 2024 DO NOT USE CHC's .dll method.
 * ...OR ...
 * patch it in memory on-the-fly using the UT3 Tools app, thus not requiring a dll, nor any edits to the exe.
-* 2nd understand that is not a server patch, because apparently CHC couldn't be bothered.
+* 2nd understand that this is not a server patch, because apparently CHC couldn't be bothered and neither can i, you will have to patch your server exe manually - see below!.
 
+// sigh:-
 // .. so first you lose your server and noone can be bothered to tell you how to fix it.
 // ... Now you lost PhysX so your usign ai to do stuff for you that breaks other stuff.
 // ... && Now you have a conflict with physx which means you cannto play online, as a result of AI nonsense and ignorance in genral, congratulations.
@@ -60,7 +62,8 @@ In Short:
 2. The so called garbled protocol thingy has never occured for me EVER, if this is happening, you probably fucked something else up
 3. These are just string edits which shoudl be publcily available, nto locked behind soem stupid thing
 
-** do this **
+** do this ** 
+* Note: these are  Game 2.1 exe addresses, NOT the Dedicated Server exe addresses.
 1. Offset: 0192AE70 (17 bytes) -> gpsp.openspy.net
 2. Offset: 0192A738 (17 bytes) -> gpcm.openspy.net
 3. Offset: 01927DB8 (25 bytes) -> %s.available.openspy.net
@@ -87,5 +90,5 @@ In Short:
 *	"u3.epicgames.com"
 * to 
 *	"gpcm.openspy.net"
-Connection accepted.....Parse Error.....Parse Error.....Parse Error.....Parse Error.....gpcm.openspy.net.
+* Result:: Connection accepted.....Parse Error.....Parse Error.....Parse Error.....Parse Error.....gpcm.openspy.net.
 
