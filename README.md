@@ -2,11 +2,11 @@
 ** important stuff you need to know for UT3 2027
 *  a push for UT3's 20th anniversary to be good. You should contribute.
 In Short:
-    ut3 online 
-    ut3 ps3 is back
-    some new content & tools
-    info & support for physx on modern hardware.
-    the usual rants 
+* ut3 online 
+* ut3 ps3 is back
+* some new content & tools
+* info & support for physx on modern hardware.
+* the usual rants 
 
 [rants] - These explain why you need to read, ummm everything! 
 * People are using AI to build stuff, which is going to cause issues.
