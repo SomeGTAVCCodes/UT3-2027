@@ -37,7 +37,7 @@ In Short:
 [instructions]
 * Take the PhysXCore.dll from M'Edge, and use that for UT3 
 * Then use the Shatter physxloader.dll + uini, although the ini does nothing.
-// ...if should be ok, but i do not have modern hardware to test on
+* // ...if should be ok, but i do not have modern hardware to test on
 
 
 [Online]:: Fixing the online patch blunders by people.
@@ -47,10 +47,10 @@ In Short:
 * patch it in memory on-the-fly using the UT3 Tools app, thus not requiring a dll, nor any edits to the exe.
 * 2nd understand that this is not a server patch, because apparently CHC couldn't be bothered and neither can i, you will have to patch your server exe manually - see below!.
 
-// sigh:-
-// .. so first you lose your server and noone can be bothered to tell you how to fix it.
-// ... Now you lost PhysX so your usign ai to do stuff for you that breaks other stuff.
-// ... && Now you have a conflict with physx which means you cannto play online, as a result of AI nonsense and ignorance in genral, congratulations.
+* // sigh:-
+* // .. so first you lose your server and noone can be bothered to tell you how to fix it.
+* // ... Now you lost PhysX so your usign ai to do stuff for you that breaks other stuff.
+* // ... && Now you have a conflict with physx which means you cannto play online, as a result of AI nonsense and ignorance in genral, congratulations.
 * Luckily, you can steal the info and fixes you need from here, for your websites and servers to profit from whilst completely ignoring the fact that i am the one yet again doing this
 
 * You can see this new UT3 tools including "open spy patcher" app by TKBS here:
@@ -84,8 +84,11 @@ In Short:
 ** same thing we did with epic servers
 ** Open UT3.exe in Hex Editor of choice and replace:
 *	Query Error: ...xáÒ.%s.ms%d.gamespy.com.
-* with 
+* with orignally this 
 *	Query Error: ...xáÒ.u3.epicgames.com....
+* which is now this 
+*	Query Error: ...xáÒ.gpcm.openspy.net.....\
+*	or whaetevr the fuck it shoudl be
 
 [gpcm fix]
 * change 
@@ -94,3 +97,13 @@ In Short:
 *	"gpcm.openspy.net"
 * Result:: Connection accepted.....Parse Error.....Parse Error.....Parse Error.....Parse Error.....gpcm.openspy.net.
 
+
+* If your stuck you have several options;-
+1. use the binary difference patch method i released a million years ago
+2. use the pre-patched exe i have provided 
+3. patch the exe directly yourself. - again if you can't do it with the instructions, then compare exe's with one that is done and learn how to do  it yourself.
+4. use the UT3 Tools provided by TKBS to patch your exe in memory, preserving your original exe.
+
+* DO NOT DO THIS:: 
+1. DO NOT use the chc patch dll at your own risk, for no real benefit, and lpontetnailyl lose physx support in the future if you do not have 32bit physx supporting hardware.
+2. DO NOT use the bullshit AI, GOOGLE AND STEAM files which provide you with an outdated and hacked / cracked exe /
