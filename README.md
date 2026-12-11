@@ -21,24 +21,20 @@ In Short:
 ** unfortunately YOU CAN'T ALL USE THE SAME FUCKING .DLL people, 
 * note: being a good coder, or paying for AI will not create good content ever!, you need a fucking brain that understadns the fuckgin world you live in and the cosequences of random actions!
 
-** IF using modern hardware 
-** && IF you patch your exe directly:: 
-**  you can use the physx Dinput8 hook on the github project called "pxvk-2.0.0" || (https://github.com/Peter0x44/pxvk)
-** IF your using the CHC Dinput8.dll for online patch, then you cannot use the physx patch! 
-** So you need to use another one: (https://github.com/Arecsu/shatter).
-
-** **__BUT it is better to patch your exe directly, and not use the dll hack.__**
+* ** IF using modern hardware && IF you patch your exe directly:: 
+* you can use the physx Dinput8 hook on the github project called "pxvk-2.0.0" || (https://github.com/Peter0x44/pxvk)
+* IF your using the CHC Dinput8.dll for online patch, then you cannot use the physx patch! 
+* So you need to use another one: (https://github.com/Arecsu/shatter).
+* **__BUT it is better to patch your exe directly, and not use the dll hack.__**
 * See below or use the included patched exe in UT3Tools.
 
-* Shatter is written for mirrors edge:
-* But mirrors edge binaries are compatible with UT3 
+* Shatter is written for mirrors edge the binaries are (should be) compatible with UT3 
 * https://github.com/Arecsu/shatter
 
 [instructions]
 * Take the PhysXCore.dll from M'Edge, and use that for UT3 
 * Then use the Shatter physxloader.dll + uini, although the ini does nothing.
 * // ...if should be ok, but i do not have modern hardware to test on
-
 
 [Online]:: Fixing the online patch blunders by people.
 * 1st you should ** Patch your exe directly. 
